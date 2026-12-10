@@ -17,6 +17,10 @@ Système de recommandation e-commerce multi-objectif (**clicks, carts, orders**)
 | Soumission | Modèle | Public score | Private score |
 |---|---|---|---|
 | `submission.csv.gz` | LightGBM ranker (LambdaRank) | **0,58884** | **0,58850** |
+| `submission.csv.gz` | LightGBM ranker (LambdaRank) | **0,59146** | **0,59154** |
+
+<img width="1916" height="783" alt="Screenshot_5" src="https://github.com/user-attachments/assets/68f5dce9-c552-4dc2-a450-0fa5e91130e3" />
+
 
 La compétition est terminée : la soumission est évaluée comme *late submission*. Elle reçoit un score officiel mais n'entre pas dans le classement.
 
