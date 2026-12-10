@@ -1,0 +1,13 @@
+# Environment used: Kaggle Notebooks (Python 3, CPU, 31 GB RAM)
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+lightgbm
+orjson
+psutil
+matplotlib
+seaborn
+# optional (GRU4Rec model)
+torch

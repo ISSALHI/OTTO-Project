@@ -1,0 +1,5 @@
+metric,value
+max_recall_clicks,0.5784
+max_recall_carts,0.4773
+max_recall_orders,0.6962
+max_weighted_recall@20,0.6188

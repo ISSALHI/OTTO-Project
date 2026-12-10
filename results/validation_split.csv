@@ -1,0 +1,8 @@
+statistic,value
+split_ts,1661119199
+train_part_events,163955124
+train_part_sessions,11098525
+validation_week_sessions,1801254
+evaluation_sessions_sampled,360251
+ranker_training_sessions,180125
+model_evaluation_sessions,180126

@@ -1,0 +1,13 @@
+item,value
+run_mode,full
+submission_model,LightGBM ranker (LambdaRank)
+test_sessions,1671803
+rows,5015409
+csv_size_mb,782.2
+sessions_with_single_event,44.87%
+sessions_with_less_than_20_candidates,0.46%
+mean_candidates_per_session,40.97
+predictions_from_session_history,~13%
+predictions_from_co_visitation,~86-87%
+predictions_from_popularity_fallback,0.21%
+format_checks,11/11 passed

@@ -1,0 +1,2 @@
+submission,model,public_score,private_score,status
+submission.csv.gz,LightGBM ranker (LambdaRank),0.58884,0.58850,Complete (late submission after deadline)

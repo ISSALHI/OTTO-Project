@@ -1,0 +1,4 @@
+target,train_rows,train_sessions,positive_rate,best_iteration,final_training_rows
+clicks,1902365,91166,0.0479,136,4235913
+carts,420150,19848,0.0592,111,929750
+orders,257369,11920,0.0764,50,567635

@@ -1,0 +1,11 @@
+statistic,train,test
+sessions,12899779,1671803
+events,216716096,6928123
+clicks,194720954,6292632
+carts,16896191,570011
+orders,5098951,65480
+distinct_products,1855603,783486
+first_event_utc,2022-07-31 22:00:00,2022-08-28 22:00:00
+last_event_utc,2022-08-28 21:59:59,2022-09-04 21:59:51
+median_events_per_session,6,2
+consecutive_exact_duplicates,467565,7820

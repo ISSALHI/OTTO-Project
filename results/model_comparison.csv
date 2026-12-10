@@ -1,0 +1,8 @@
+model,clicks_recall@20,carts_recall@20,orders_recall@20,weighted_recall@20,execution_time_s,process_memory_gb
+LightGBM ranker (LambdaRank),0.5396,0.4282,0.6638,0.5807,2930.0,7.21
+Co-visitation heuristic,0.5274,0.4126,0.6536,0.5687,2720.0,6.31
+Session-based (history),0.3300,0.3174,0.5959,0.4857,10.9,4.25
+GRU4Rec (optional),0.1910,0.1394,0.1631,0.1588,987.1,7.38
+Popularity (recent),0.0178,0.0208,0.0093,0.0136,6.4,3.99
+Popularity (by_type),0.0085,0.0074,0.0059,0.0066,7.0,4.07
+Popularity (global),0.0084,0.0061,0.0052,0.0058,6.8,3.99
